@@ -28,6 +28,7 @@ Static marketing site for FilesPro, served by GitHub Pages. No build step.
 
 - `index.html` – home page
 - `privacy.html` – privacy policy (use this URL in Partner Center once the site is live)
+- `terms.html` – terms of service (the Terms URL on the Google OAuth consent screen)
 - `assets/` – styles, script, icons, screenshots (`shots/*.webp` at 480/800/1200/1600 wide, exported from the app repo's `store/images/screenshots-1.1`: light theme, Watercolor backdrop)
 
 Live at https://talhary.github.io/filespro/
@@ -58,6 +59,7 @@ python -m http.server 8000
 | `compare-two-folders-windows.html` | how to compare two folders in Windows |
 | `file-explorer-alternative.html` | File Explorer alternative |
 | `privacy.html` | privacy policy (Partner Center) |
+| `terms.html` | terms of service (Google OAuth consent screen) |
 
 When you add or change a page, update `sitemap.xml` (and its `lastmod`) and link the page from the
 home page's Guides section and the footers.
